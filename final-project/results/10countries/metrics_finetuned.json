@@ -1,0 +1,11 @@
+{
+  "model": "Fine-Tuned CLIP ViT-B/32 (10c, k=2)",
+  "n_test": 2000,
+  "accuracy": 0.736,
+  "macro_precision": 0.7409,
+  "macro_recall": 0.736,
+  "macro_f1": 0.7342,
+  "top2_accuracy": 0.883,
+  "top3_accuracy": 0.944,
+  "mcnemar_p": 0.000186
+}

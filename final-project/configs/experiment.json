@@ -1,0 +1,47 @@
+{
+  "project": "GeoGuessr Coach: Country-Level Street-View Image Geolocation Using a Fine-Tuned CLIP Vision Transformer",
+  "seed": 42,
+  "dataset": {
+    "repo_id": "osv5m/osv5m",
+    "repo_type": "dataset",
+    "license": "CC-BY-SA-4.0",
+    "country_codes": ["PH", "ID", "JP", "BR", "NO"],
+    "country_names": ["Philippines", "Indonesia", "Japan", "Brazil", "Norway"],
+    "pilot_images_per_class": 100,
+    "final_images_per_class": 1000,
+    "test_images_per_class": 300,
+    "demo_pool_images_per_class": 30,
+    "validation_group_column": "creator_id",
+    "validation_fraction": 0.20,
+    "max_train_share_per_creator": 0.05,
+    "max_test_share_per_creator": 0.10,
+    "max_images_per_sequence_train": 5,
+    "max_images_per_sequence_test": 3,
+    "pilot_is_subset_of_final": true
+  },
+  "model": {
+    "model_name": "openai/clip-vit-base-patch32",
+    "feature_dim": 768,
+    "image_size": 224,
+    "dropout": 0.1,
+    "candidate_unfrozen_blocks": [1, 2],
+    "selected_unfrozen_blocks": 1
+  },
+  "training": {
+    "batch_size": 32,
+    "num_workers": 2,
+    "max_epochs_baseline": 15,
+    "max_epochs_finetune": 10,
+    "early_stopping_patience": 3,
+    "selection_metric": "val_macro_f1",
+    "lr_head": 0.001,
+    "lr_encoder": 1e-05,
+    "weight_decay": 0.01,
+    "horizontal_flip": false
+  },
+  "provisional_targets": {
+    "test_accuracy": 0.70,
+    "test_macro_f1": 0.70,
+    "note": "Provisional working targets from proposal.md (vs 0.20 chance level for 5 classes); not measured results."
+  }
+}

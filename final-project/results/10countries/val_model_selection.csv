@@ -1,0 +1,4 @@
+run_name,num_unfrozen_blocks,best_epoch,best_val_macro_f1,ckpt_path
+baseline_frozen_seed42,0,6,0.7288,/content/drive/MyDrive/geoguessr-coach-10countries/checkpoints/baseline_frozen_seed42_best.pt
+finetune_k1_seed42,1,9,0.7364,/content/drive/MyDrive/geoguessr-coach-10countries/checkpoints/finetune_k1_seed42_best.pt
+finetune_k2_seed42,2,9,0.7534,/content/drive/MyDrive/geoguessr-coach-10countries/checkpoints/finetune_k2_seed42_best.pt

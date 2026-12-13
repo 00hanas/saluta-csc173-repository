@@ -1,0 +1,12 @@
+{
+  "gpu": {
+    "device": "cuda",
+    "median_ms": 6.09,
+    "p95_ms": 10.58
+  },
+  "cpu": {
+    "device": "cpu",
+    "median_ms": 166.23,
+    "p95_ms": 212.89
+  }
+}

@@ -1,0 +1,11 @@
+code,country,train_available,test_available
+PH,Philippines,9872,2440
+ID,Indonesia,36582,2628
+TH,Thailand,74763,2682
+JP,Japan,209205,2128
+BR,Brazil,140599,10425
+NO,Norway,27940,2771
+FR,France,242074,2047
+US,United States,1218664,23875
+AU,Australia,162138,11052
+ZA,South Africa,53443,2969

@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "repo_id": "osv5m/osv5m",
+  "repo_type": "dataset",
+  "country_codes": [
+    "PH",
+    "ID",
+    "JP",
+    "BR",
+    "NO"
+  ],
+  "country_names": [
+    "Philippines",
+    "Indonesia",
+    "Japan",
+    "Brazil",
+    "Norway"
+  ],
+  "pilot_images_per_class": 100,
+  "final_images_per_class": 1000,
+  "test_images_per_class": 300,
+  "demo_pool_per_class": 30,
+  "validation_group_column": "creator_id",
+  "validation_fraction": 0.2,
+  "max_train_share_per_creator": 0.05,
+  "max_test_share_per_creator": 0.1,
+  "max_per_sequence_train": 5,
+  "max_per_sequence_test": 3,
+  "resize_short_side": 256,
+  "model_name": "openai/clip-vit-base-patch32",
+  "image_size": 224
+}

@@ -1,0 +1,6 @@
+country,code,train,val,test,demo_pool
+Philippines,PH,742,258,300,30
+Indonesia,ID,857,143,300,30
+Japan,JP,774,226,300,30
+Brazil,BR,821,179,300,30
+Norway,NO,833,167,300,30

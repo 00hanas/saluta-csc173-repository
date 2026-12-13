@@ -1,0 +1,26 @@
+# Python & Virtual Environments
+__pycache__/
+*.pyc
+.venv/
+app/.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+app/.preview_cache/
+
+# Raw Datasets & Large Model Weights (hosted on Hugging Face Hub)
+data/metadata/
+data/processed/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.zip
+
+# Secrets & OS Files
+.env
+*.token
+secrets*
+.DS_Store
+Thumbs.db
+.vscode/

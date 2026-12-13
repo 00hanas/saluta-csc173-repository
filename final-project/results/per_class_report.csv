@@ -1,0 +1,11 @@
+model,country_code,country_name,precision,recall,f1,support
+baseline,PH,Philippines,0.6489,0.69,0.6688,300
+baseline,ID,Indonesia,0.7929,0.5233,0.6305,300
+baseline,JP,Japan,0.8494,0.8833,0.866,300
+baseline,BR,Brazil,0.779,0.9167,0.8423,300
+baseline,NO,Norway,0.8994,0.9533,0.9256,300
+finetuned,PH,Philippines,0.6735,0.66,0.6667,300
+finetuned,ID,Indonesia,0.7346,0.6367,0.6821,300
+finetuned,JP,Japan,0.8805,0.86,0.8702,300
+finetuned,BR,Brazil,0.8221,0.8933,0.8562,300
+finetuned,NO,Norway,0.8899,0.97,0.9282,300

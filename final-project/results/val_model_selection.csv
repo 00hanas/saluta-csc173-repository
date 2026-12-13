@@ -1,0 +1,4 @@
+run_name,num_unfrozen_blocks,best_epoch,best_val_macro_f1,peak_gpu_gb,avg_epoch_sec,ckpt_path
+baseline_frozen_seed42,0,8,0.8595,0.0,74.83,/content/drive/MyDrive/geoguessr-coach/checkpoints/baseline_frozen_seed42_best.pt
+finetune_k1_seed42,1,5,0.8694,0.92,33.63,/content/drive/MyDrive/geoguessr-coach/checkpoints/finetune_k1_seed42_best.pt
+finetune_k2_seed42,2,4,0.8693,1.03,34.49,/content/drive/MyDrive/geoguessr-coach/checkpoints/finetune_k2_seed42_best.pt

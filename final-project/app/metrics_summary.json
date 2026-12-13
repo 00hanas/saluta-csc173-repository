@@ -1,0 +1,49 @@
+{
+  "model_name": "openai/clip-vit-base-patch32",
+  "num_unfrozen_blocks": 2,
+  "country_codes": [
+    "PH",
+    "ID",
+    "TH",
+    "JP",
+    "BR",
+    "NO",
+    "FR",
+    "US",
+    "AU",
+    "ZA"
+  ],
+  "country_names": [
+    "Philippines",
+    "Indonesia",
+    "Thailand",
+    "Japan",
+    "Brazil",
+    "Norway",
+    "France",
+    "United States",
+    "Australia",
+    "South Africa"
+  ],
+  "baseline": {
+    "model": "Frozen CLIP ViT-B/32 Baseline (10c)",
+    "n_test": 2000,
+    "accuracy": 0.7065,
+    "macro_precision": 0.7215,
+    "macro_recall": 0.7065,
+    "macro_f1": 0.7027,
+    "top2_accuracy": 0.8615,
+    "top3_accuracy": 0.9255
+  },
+  "finetuned": {
+    "model": "Fine-Tuned CLIP ViT-B/32 (10c, k=2)",
+    "n_test": 2000,
+    "accuracy": 0.736,
+    "macro_precision": 0.7409,
+    "macro_recall": 0.736,
+    "macro_f1": 0.7342,
+    "top2_accuracy": 0.883,
+    "top3_accuracy": 0.944
+  },
+  "mcnemar_p": 0.000186
+}

@@ -1,0 +1,6 @@
+country,test_images,test_creators,shared_creators,share_of_test_images_from_shared,share_of_train_images_from_shared,missing_creator_train,missing_creator_test
+Philippines,2440,61,46,0.977,0.786,0,0
+Indonesia,2628,85,74,0.97,0.465,0,0
+Japan,2128,77,76,1.0,0.963,0,0
+Brazil,10425,190,172,0.958,0.923,2,0
+Norway,2771,78,68,0.984,0.948,6,0

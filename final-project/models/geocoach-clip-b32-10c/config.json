@@ -1,0 +1,35 @@
+{
+  "model_name": "openai/clip-vit-base-patch32",
+  "num_classes": 10,
+  "country_codes": [
+    "PH",
+    "ID",
+    "TH",
+    "JP",
+    "BR",
+    "NO",
+    "FR",
+    "US",
+    "AU",
+    "ZA"
+  ],
+  "country_names": [
+    "Philippines",
+    "Indonesia",
+    "Thailand",
+    "Japan",
+    "Brazil",
+    "Norway",
+    "France",
+    "United States",
+    "Australia",
+    "South Africa"
+  ],
+  "dropout": 0.1,
+  "num_unfrozen_blocks": 2,
+  "best_epoch": 9,
+  "best_val_macro_f1": 0.7534,
+  "seed": 42,
+  "weights_sha256": "6f14df76631176256191255639abfface453d5e04b8f82990bd3e6ddb81e7c99",
+  "weights_size_mb": 349.88
+}

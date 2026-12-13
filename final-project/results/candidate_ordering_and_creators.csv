@@ -1,0 +1,6 @@
+country,n_images,first_row,last_row,hypothetical_archives_with_any,largest_archive_share,distinct_creators,top1_creator_share,top5_creator_share
+Philippines,9872,754225,3251643,3,0.522,166,0.204,0.669
+Indonesia,36582,681671,755203,3,0.52,206,0.292,0.604
+Japan,209205,3292783,4893222,7,0.239,544,0.18,0.555
+Brazil,140599,57150,308619,6,0.354,506,0.117,0.42
+Norway,27940,4475021,4887023,5,0.499,184,0.234,0.479

@@ -1,0 +1,18 @@
+{
+  "model": "Frozen CLIP ViT-B/32 Baseline",
+  "n_test": 1500,
+  "accuracy": 0.7933,
+  "accuracy_ci95": [
+    0.7733,
+    0.814
+  ],
+  "macro_precision": 0.7939,
+  "macro_recall": 0.7933,
+  "macro_f1": 0.7866,
+  "macro_f1_ci95": [
+    0.7671,
+    0.8066
+  ],
+  "top2_accuracy": 0.9333,
+  "top3_accuracy": 0.9807
+}

@@ -1,0 +1,63 @@
+{
+  "config": {
+    "seed": 42,
+    "repo_id": "osv5m/osv5m",
+    "repo_type": "dataset",
+    "candidate_countries": [
+      "Philippines",
+      "Indonesia",
+      "Japan",
+      "Brazil",
+      "Norway"
+    ],
+    "final_countries": [
+      "PH",
+      "ID",
+      "JP",
+      "BR",
+      "NO"
+    ],
+    "pilot_images_per_class": 100,
+    "final_images_per_class": 1000,
+    "model_name": "openai/clip-vit-base-patch32",
+    "image_size": 224,
+    "batch_size": 32,
+    "num_workers": 2,
+    "max_epochs_baseline": 15,
+    "max_epochs_finetune": 10,
+    "early_stopping_patience": 3,
+    "lr_head": 0.001,
+    "lr_encoder": 1e-05,
+    "weight_decay": 0.01,
+    "num_unfrozen_blocks": null
+  },
+  "subset_plan": {
+    "country_codes": [
+      "PH",
+      "ID",
+      "JP",
+      "BR",
+      "NO"
+    ],
+    "country_names": [
+      "Philippines",
+      "Indonesia",
+      "Japan",
+      "Brazil",
+      "Norway"
+    ],
+    "pilot_images_per_class": 100,
+    "final_images_per_class": 1000,
+    "test_images_per_class": 300,
+    "validation_group_column": "creator_id",
+    "validation_fraction": 0.2,
+    "max_train_share_per_creator": 0.05,
+    "max_test_share_per_creator": 0.1,
+    "pilot_is_subset_of_final": true
+  },
+  "max_per_creator": {
+    "pilot": 5,
+    "final": 50,
+    "test": 30
+  }
+}
