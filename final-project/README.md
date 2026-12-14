@@ -143,8 +143,10 @@ To test whether partial fine-tuning becomes even more impactful as geographic cl
 ![10-Country Fine-Tuned Confusion Matrix](figures/confusion_10countries.png)
 
 ### Interactive Demo
-- **Web App:** Deployed using the **10-Country World Edition** (`final-project-10countries/app/app.py`) with 250 unseen official test images, 4 game modes, 50/50 lifeline, GeoCoach Field Tips, photo upload mode, and Light/Dark themes (5-country version also available in `app/app.py`).
-- **Links & Demo Video:** See [presentation-link.md](presentation-link.md).
+- **One-Click Cloud Demo (Google Colab + Gradio `share=True`):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/00hanas/saluta-csc173-repository/blob/master/final-project/notebooks/04_launch_demo.ipynb) *(downloads `00hanas/geoguessr-coach-clip-b32-10c` automatically and opens a live public Gradio link)*
+- **Model Weights (Hugging Face Hub):** https://huggingface.co/00hanas/geoguessr-coach-clip-b32-10c *(349.88 MB `safetensors`, 10-Country World Edition)*
+- **Local Web App:** `python app/app.py` (250 unseen official test images, 4 game modes, 50/50 lifeline, GeoCoach Field Tips, photo upload mode, Soft-Clay Light/Dark themes). *(Note: Hugging Face Gradio Spaces now require a paid PRO subscription (`402 Payment Required`), so we use free Hugging Face Hub model hosting + one-click Colab Gradio + local deployment.)*
+- **Demo Video & Presentation Links:** See [presentation-link.md](presentation-link.md).
 
 ## Discussion
 - **Strong Pretrained Foundation + Targeted Fine-Tuning Gain:** Frozen CLIP ViT-B/32 features already reach `79.33%` test accuracy (`0.7866` macro-F1), confirming CLIP's strong out-of-the-box scene and script representations. Unfreezing just the last transformer block (`k=1`) improved F1 on 4 of 5 countries and most notably resolved the baseline's severe under-recall on **Indonesia** (lifting ID recall from `52.33%` to `63.67%`, cutting `ID → PH` errors from `95` to `76` and `ID → BR` from `42` to `28`). Unfreezing two blocks (`k=2`) overfit faster (`0.9417` train F1 vs. `0.8693` val F1), validating the choice of `k=1`.
@@ -172,7 +174,7 @@ python -m venv .venv
 pip install -r requirements.txt
 python app.py
 ```
-- **Model Weights (`349.86 MB`):** Place `models/geocoach-clip-b32/` locally (see [models/README.md](models/README.md), SHA-256 `569f6a3896b84f468cc0cbb4b5bfbe1334e4b679ccad59bd6ae14d19dd4272d3`) or set `$env:MODEL_SOURCE = "<hf-user>/geoguessr-coach-clip-b32"`.
+- **Model Weights (`349.88 MB`):** Hosted on Hugging Face Hub at https://huggingface.co/00hanas/geoguessr-coach-clip-b32-10c (see [models/README.md](models/README.md) for SHA-256 checksums), or set `$env:MODEL_SOURCE = "00hanas/geoguessr-coach-clip-b32-10c"`.
 - **Reproducing Training:** Run [01_data_preparation_outputs.ipynb](notebooks/01_data_preparation_outputs.ipynb), [02_training_outputs.ipynb](notebooks/02_training_outputs.ipynb), and [03_evaluation_outputs.ipynb](notebooks/03_evaluation_outputs.ipynb) in Google Colab (T4 GPU) with dependencies in [requirements.txt](requirements.txt).
 
 ## AI-Use Declaration

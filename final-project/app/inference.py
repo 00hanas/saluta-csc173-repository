@@ -154,6 +154,8 @@ def get_predictor(model_source: str | None = None, allow_demo_fallback: bool = T
             if (default_path / "model.safetensors").exists():
                 source = str(default_path)
                 break
+    if not source and os.environ.get("SPACE_ID"):
+        source = "00hanas/geoguessr-coach-clip-b32-10c"
     if source:
         resolved = _resolve_model_dir(source, revision=os.environ.get("MODEL_REVISION"))
         if resolved is not None:

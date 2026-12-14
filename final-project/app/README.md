@@ -9,6 +9,8 @@ python_version: "3.12"
 app_file: app.py
 pinned: false
 license: cc-by-sa-4.0
+models:
+  - 00hanas/geoguessr-coach-clip-b32-10c
 datasets:
   - osv5m/osv5m
 ---

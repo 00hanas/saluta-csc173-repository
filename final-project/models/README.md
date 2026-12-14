@@ -20,7 +20,7 @@ models/geocoach-clip-b32/
 ## Hosting & Download
 - **5-Country Model (`models/geocoach-clip-b32/`):** `349.86 MB` (`k=1`, FP32), SHA-256 `569f6a3896b84f468cc0cbb4b5bfbe1334e4b679ccad59bd6ae14d19dd4272d3`
 - **10-Country World Edition (`models/geocoach-clip-b32-10c/` — deployed in `app/`):** `349.88 MB` (`k=2`, FP32), SHA-256 `6f14df76631176256191255639abfface453d5e04b8f82990bd3e6ddb81e7c99`
-- **Primary Host (Hugging Face Hub):** `https://huggingface.co/<hf-username>/geoguessr-coach-clip-b32`
+- **Primary Host (Hugging Face Hub):** https://huggingface.co/00hanas/geoguessr-coach-clip-b32-10c
 - **Alternative (no HF account):** GitHub Release asset (`geocoach-clip-b32-10c.zip`)
 
 ## License Note
