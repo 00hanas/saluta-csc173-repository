@@ -29,7 +29,7 @@ Determining where a street-level photograph was captured from visual content alo
 - Prepare a balanced, leakage-controlled 5-country subset of OpenStreetView-5M (`PH`, `ID`, `JP`, `BR`, `NO`) preserving the official train/test separation and grouping validation by photographer (`creator_id`).
 - Compare a frozen `CLIP ViT-B/32` vision encoder baseline against partial fine-tuning of the last 1–2 transformer blocks under identical data, augmentation, and selection protocols.
 - Evaluate both models once on the official test set using accuracy, macro-precision, macro-recall, macro-F1, top-2/top-3 accuracy, confusion matrices, per-country F1, bootstrap 95% confidence intervals, McNemar's test, and GPU/CPU inference latency.
-- Deliver **GeoGuessr Coach**, a lightweight Human-vs.-AI web application powered by the fine-tuned model.
+- Scale the evaluation to a **10-country World Edition** (`PH, ID, TH, JP, BR, NO, FR, US, AU, ZA`) across 6 continents and deliver **GeoGuessr Coach**, a lightweight Human-vs.-AI web application powered by the fine-tuned model.
 
 ## Related Work
 - **OpenStreetView-5M (OSV-5M) [1]:** Introduces a 5.1M crowd-sourced Mapillary street-view benchmark with ≥1 km spatial and sequence-level train/test separation, demonstrating that CLIP-pretrained vision encoders outperform ImageNet-pretrained ResNet-50 and DINOv2 on global geolocation and that unfreezing the final ViT block improves over a frozen encoder.
@@ -142,11 +142,11 @@ To test whether partial fine-tuning becomes even more impactful as geographic cl
 
 ![10-Country Fine-Tuned Confusion Matrix](figures/confusion_10countries.png)
 
-### Interactive Demo
+### Interactive Demo & Presentation
+- **Presentation Slides & Recorded Demo Video (Google Drive):** https://drive.google.com/drive/folders/1-2nwnmrTvMnXS-8RA_fG3xEDYkaHIQpL?usp=drive_link *(also in [presentation/README.md](presentation/README.md))*
 - **One-Click Cloud Demo (Google Colab + Gradio `share=True`):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/00hanas/saluta-csc173-repository/blob/master/final-project/notebooks/04_launch_demo.ipynb) *(downloads `00hanas/geoguessr-coach-clip-b32-10c` automatically and opens a live public Gradio link)*
 - **Model Weights (Hugging Face Hub):** https://huggingface.co/00hanas/geoguessr-coach-clip-b32-10c *(349.88 MB `safetensors`, 10-Country World Edition)*
 - **Local Web App:** `python app/app.py` (250 unseen official test images, 4 game modes, 50/50 lifeline, GeoCoach Field Tips, photo upload mode, Soft-Clay Light/Dark themes). *(Note: Hugging Face Gradio Spaces now require a paid PRO subscription (`402 Payment Required`), so we use free Hugging Face Hub model hosting + one-click Colab Gradio + local deployment.)*
-- **Demo Video & Presentation Links:** See [presentation-link.md](presentation-link.md).
 
 ## Discussion
 - **Strong Pretrained Foundation + Targeted Fine-Tuning Gain:** Frozen CLIP ViT-B/32 features already reach `79.33%` test accuracy (`0.7866` macro-F1), confirming CLIP's strong out-of-the-box scene and script representations. Unfreezing just the last transformer block (`k=1`) improved F1 on 4 of 5 countries and most notably resolved the baseline's severe under-recall on **Indonesia** (lifting ID recall from `52.33%` to `63.67%`, cutting `ID → PH` errors from `95` to `76` and `ID → BR` from `42` to `28`). Unfreezing two blocks (`k=2`) overfit faster (`0.9417` train F1 vs. `0.8693` val F1), validating the choice of `k=1`.
